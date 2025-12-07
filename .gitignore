@@ -1,0 +1,11 @@
+# Dépendances Node.js
+/node_modules
+
+# Dossiers de build (générés par Next.js)
+/.next
+/out
+
+# Fichiers de log et de cache
+npm-debug.log
+.DS_Store
+*.local
